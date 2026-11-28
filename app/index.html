@@ -1,186 +1,109 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width,initial-scale=1" />
-    <meta name="theme-color" content="#234c3e" />
-    <meta
-      name="description"
-      content="Hearthbook — a little clarity for the life you share."
-    />
-    <title>Hearthbook · Your household, in balance</title>
-    <link rel="stylesheet" href="styles.css" />
-    <script defer src="data.js"></script>
-    <script defer src="charts.js"></script>
-    <script defer src="app.js"></script>
-  </head>
-  <body>
-    <a class="skip-link" href="#main">Skip to content</a>
-    <div class="shell">
-      <aside class="sidebar">
-        <a class="brand" href="#/" aria-label="Hearthbook home"
-          ><span class="brand-mark">h<span>•</span></span
-          ><span
-            >hearthbook<span class="brand-sub">ROOM TO LIVE.</span></span
-          ></a
-        >
-        <div class="household">
-          <span class="household-icon">⌂</span
-          ><span
-            >The everyday household<small>Your private money space</small></span
-          >
-        </div>
-        <div class="nav-label">YOUR MONEY</div>
-        <nav aria-label="Main navigation">
-          <a href="#/" data-route="dashboard"
-            ><span class="nav-icon">▦</span> Dashboard</a
-          ><a href="#/transactions" data-route="transactions"
-            ><span class="nav-icon">⇄</span> Transactions</a
-          ><a href="#/budgets" data-route="budgets"
-            ><span class="nav-icon">▤</span> Budgets</a
-          ><a href="#/insights" data-route="insights"
-            ><span class="nav-icon">◴</span> Insights</a
-          >
-        </nav>
-        <div class="sidebar-note">
-          <span class="sprout" aria-hidden="true">✳</span>
-          <h3>Small steps.<br />More breathing room.</h3>
-          <p>A plan for your money is a little more space for what matters.</p>
-          <a href="#/budgets">Make room in your budget <span>↗</span></a>
-        </div>
-        <div class="local-note">
-          <span class="status-dot"></span> Saved on this device<small
-            >No account. Just your household.</small
-          >
-        </div>
-        <div class="profile">
-          <span class="avatar">H</span
-          ><span>Home sweet home<small>Personal workspace</small></span>
-        </div>
-      </aside>
-      <div class="workspace">
-        <header class="topbar">
-          <span class="breadcrumb"
-            >Your household <span>/</span>
-            <strong id="page-label">Dashboard</strong></span
-          ><span class="privacy-label"
-            ><span class="status-dot"></span> Private by design</span
-          ><button
-            class="icon-button mobile-menu"
-            aria-label="Toggle navigation"
-            aria-expanded="false"
-          >
-            ☰
-          </button>
-        </header>
-        <main id="main" tabindex="-1"></main>
-        <footer class="page-footer">
-          <span>Made for a life well lived.</span
-          ><span
-            >Hearthbook <span class="footer-flower">✳</span> A little clarity
-            goes a long way.</span
-          >
-        </footer>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#234c3e">
+  <meta name="description" content="Hearthbook — a little clarity for the life you share.">
+  <title>Hearthbook · Your household, in balance</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="data.js"></script>
+  <script defer src="charts.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="shell">
+    <aside class="sidebar">
+      <a class="brand" href="#/" aria-label="Hearthbook home">
+        <span class="brand-mark">h<span>•</span></span>
+        <span>hearthbook<span class="brand-sub">ROOM TO LIVE.</span></span>
+      </a>
+      <div class="household">
+        <span class="household-icon">⌂</span>
+        <span>The everyday household<small>Your private money space</small></span>
       </div>
+      <div class="nav-label">YOUR MONEY</div>
+      <nav aria-label="Main navigation">
+        <a href="#/" data-route="dashboard"><span class="nav-icon">▦</span> Dashboard</a>
+        <a href="#/transactions" data-route="transactions"><span class="nav-icon">⇄</span> Transactions</a>
+        <a href="#/budgets" data-route="budgets"><span class="nav-icon">▤</span> Budgets</a>
+        <a href="#/insights" data-route="insights"><span class="nav-icon">◴</span> Insights</a>
+      </nav>
+      <div class="sidebar-note">
+        <span class="sprout" aria-hidden="true">✳</span>
+        <h3>Small steps.<br>More breathing room.</h3>
+        <p>A plan for your money is a little more space for what matters.</p>
+        <a href="#/budgets">Make room in your budget <span>↗</span></a>
+      </div>
+      <div class="local-note">
+        <span class="status-dot"></span> Saved on this device
+        <small>No account. Just your household.</small>
+      </div>
+      <div class="profile">
+        <span class="avatar">H</span>
+        <span>Home sweet home<small>Personal workspace</small></span>
+      </div>
+    </aside>
+    <div class="workspace">
+      <header class="topbar">
+        <span class="breadcrumb">Your household <span>/</span> <strong id="page-label">Dashboard</strong></span>
+        <span class="privacy-label"><span class="status-dot"></span> Private by design</span>
+      </header>
+      <main id="main" tabindex="-1"></main>
+      <footer class="page-footer">
+        <span>Made for a life well lived.</span>
+        <span>Hearthbook <span class="footer-flower">✳</span> A little clarity goes a long way.</span>
+      </footer>
     </div>
-    <dialog id="entry-dialog" aria-labelledby="entry-title">
-      <form id="entry-form">
-        <div class="dialog-top">
-          <div>
-            <span class="eyebrow">YOUR HOUSEHOLD LEDGER</span>
-            <h2 id="entry-title">Add a transaction</h2>
-          </div>
-          <button
-            type="button"
-            class="icon-button close-dialog"
-            aria-label="Close dialog"
-          >
-            ×
-          </button>
-        </div>
-        <input name="id" type="hidden" />
-        <div class="form-grid">
-          <label
-            >Type<select name="type">
-              <option value="expense">Expense</option>
-              <option value="income">Income</option>
-            </select></label
-          ><label
-            >Amount ($)<input
-              name="amount"
-              type="number"
-              min="0.01"
-              max="100000000"
-              step="0.01"
-              required
-              inputmode="decimal"
-              placeholder="0.00" /></label
-          ><label>Category<select name="category"></select></label
-          ><label>Date<input name="date" type="date" required /></label
-          ><label class="full"
-            >Merchant or source<input
-              name="merchant"
-              maxlength="80"
-              required
-              placeholder="e.g. Sunday farmers market" /></label
-          ><label class="full"
-            >Note <span class="muted">(optional)</span
-            ><input
-              name="note"
-              maxlength="180"
-              placeholder="A little context for later"
-          /></label>
-        </div>
-        <div class="dialog-actions">
-          <button type="button" class="button secondary close-dialog">
-            Cancel</button
-          ><button type="submit" class="button primary">
-            Save transaction
-          </button>
-        </div>
-      </form>
-    </dialog>
-    <dialog id="budget-dialog" aria-labelledby="budget-title">
-      <form id="budget-form">
-        <div class="dialog-top">
-          <div>
-            <span class="eyebrow">MAKE A LITTLE ROOM</span>
-            <h2 id="budget-title">Set your monthly limits</h2>
-          </div>
-          <button
-            type="button"
-            class="icon-button close-dialog"
-            aria-label="Close dialog"
-          >
-            ×
-          </button>
-        </div>
-        <p class="muted">
-          These category limits apply to every month. Set zero to leave a
-          category unbudgeted.
-        </p>
-        <div id="budget-fields" class="form-grid"></div>
-        <div class="dialog-actions">
-          <button type="button" class="button secondary close-dialog">
-            Cancel</button
-          ><button class="button primary" type="submit">Save budgets</button>
-        </div>
-      </form>
-    </dialog>
-    <dialog id="delete-dialog" aria-labelledby="delete-title">
-      <form id="delete-form">
-        <h2 id="delete-title">Remove this transaction?</h2>
-        <p id="delete-description" class="muted"></p>
-        <input name="id" type="hidden" />
-        <div class="dialog-actions">
-          <button type="button" class="button secondary close-dialog">
-            Keep transaction</button
-          ><button class="button danger" type="submit">
-            Delete transaction
-          </button>
-        </div>
-      </form>
-    </dialog>
-    <div id="toast" role="status" aria-live="polite"></div>
-  </body>
+  </div>
+
+  <dialog id="entry-dialog" aria-labelledby="entry-title">
+    <form id="entry-form">
+      <div class="dialog-top">
+        <div><span class="eyebrow">YOUR HOUSEHOLD LEDGER</span><h2 id="entry-title">Add a transaction</h2></div>
+        <button type="button" class="icon-button close-dialog" aria-label="Close dialog">×</button>
+      </div>
+      <input name="id" type="hidden">
+      <div class="form-grid">
+        <label>Type<select name="type"><option value="expense">Expense</option><option value="income">Income</option></select></label>
+        <label>Amount ($)<input name="amount" type="number" min="0.01" max="100000000" step="0.01" required inputmode="decimal" placeholder="0.00"></label>
+        <label>Category<select name="category"></select></label>
+        <label>Date<input name="date" type="date" required></label>
+        <label class="full">Merchant or source<input name="merchant" maxlength="80" required placeholder="e.g. Sunday farmers market"></label>
+        <label class="full">Note <span class="muted">(optional)</span><input name="note" maxlength="180" placeholder="A little context for later"></label>
+      </div>
+      <div class="dialog-actions">
+        <button type="button" class="button secondary close-dialog">Cancel</button>
+        <button type="submit" class="button primary">Save transaction</button>
+      </div>
+    </form>
+  </dialog>
+  <dialog id="budget-dialog" aria-labelledby="budget-title">
+    <form id="budget-form">
+      <div class="dialog-top">
+        <div><span class="eyebrow">MAKE A LITTLE ROOM</span><h2 id="budget-title">Set your monthly limits</h2></div>
+        <button type="button" class="icon-button close-dialog" aria-label="Close dialog">×</button>
+      </div>
+      <p class="muted">These category limits apply to every month. Set zero to leave a category unbudgeted.</p>
+      <div id="budget-fields" class="form-grid"></div>
+      <div class="dialog-actions">
+        <button type="button" class="button secondary close-dialog">Cancel</button>
+        <button class="button primary" type="submit">Save budgets</button>
+      </div>
+    </form>
+  </dialog>
+  <dialog id="delete-dialog" aria-labelledby="delete-title">
+    <form id="delete-form">
+      <h2 id="delete-title">Remove this transaction?</h2>
+      <p id="delete-description" class="muted"></p>
+      <input name="id" type="hidden">
+      <div class="dialog-actions">
+        <button type="button" class="button secondary close-dialog">Keep transaction</button>
+        <button class="button danger" type="submit">Delete transaction</button>
+      </div>
+    </form>
+  </dialog>
+  <div id="toast" role="status" aria-live="polite"></div>
+</body>
 </html>

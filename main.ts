@@ -16,6 +16,7 @@
 
 // Hearthbook packages a private household ledger with four genuine browser screenshots.
 // All application assets are local; the official dossier writer below is unchanged.
+// Run with MAKEFUN_OUTPUT_DIR=out to inspect the same hand-in locally.
 import { cpSync, existsSync, mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
