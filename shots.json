@@ -1,0 +1,34 @@
+[
+  {
+    "file": "1-dashboard.jpg",
+    "path": "#/",
+    "viewport": {
+      "width": 1280,
+      "height": 1000
+    }
+  },
+  {
+    "file": "2-budgets.jpg",
+    "path": "#/budgets",
+    "viewport": {
+      "width": 1280,
+      "height": 1000
+    }
+  },
+  {
+    "file": "3-transactions.jpg",
+    "path": "#/transactions",
+    "viewport": {
+      "width": 1280,
+      "height": 900
+    }
+  },
+  {
+    "file": "4-dashboard-phone.jpg",
+    "path": "#/",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    }
+  }
+]

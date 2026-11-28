@@ -1,0 +1,13 @@
+work/
+node_modules/
+out/
+*.keypair*
+*keypair*.json
+.env
+.env.*
+credentials
+credentials.*
+*api-key*
+*api_key*
+*.pem
+*.key
